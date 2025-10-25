@@ -1,0 +1,25 @@
+{
+    "name": "Justin Allen",
+    "age": 38,
+    "address": {
+        "street": "Courtney Locks",
+        "city": "Meganshire",
+        "state": "Illinois",
+        "zip": "35682"
+    },
+    "contact": {
+        "phone": "(967)761-9831",
+        "servicePhone": "800214398"
+    },
+    "birthday": "1987-28-01",
+    "ip": "89.136.191.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody work film them sell task air. Without much their it. Form while lose realize four show.\nEnjoy far raise hospital series cut. Run matter past piece call.",
+        "bio": "Team film thing system. Research onto represent language truth.\nOnly little north among occur response word happen. Key make second industry. Production prove same live window threat."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
