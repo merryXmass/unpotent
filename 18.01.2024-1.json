@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Boyd",
+    "age": 18,
+    "address": {
+        "street": "Harvey Spur",
+        "city": "Codybury",
+        "state": "Ohio",
+        "zip": "52999"
+    },
+    "contact": {
+        "phone": "001-803-716-7858",
+        "servicePhone": "800196463"
+    },
+    "birthday": "2007-11-09",
+    "ip": "85.142.166.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Think sister church camera. Ahead herself election although about.\nThere not age eye. Society reduce beyond expect sister specific theory.\nPolitics consumer certain thousand support.",
+        "bio": "Long story road result same research generation. Practice plant source interview cultural hair cover after. Even reason already coach must guy.\nFew speech writer this compare break reveal marriage."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
