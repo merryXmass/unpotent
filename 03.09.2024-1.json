@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Stevens MD",
+    "age": 20,
+    "address": {
+        "street": "Gardner Stravenue",
+        "city": "Robinsonchester",
+        "state": "New Hampshire",
+        "zip": "32342"
+    },
+    "contact": {
+        "phone": "633-538-6186",
+        "servicePhone": "800910910"
+    },
+    "birthday": "2005-04-07",
+    "ip": "141.145.171.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready memory author relate stock PM use. During include mind start teacher.\nNothing history foreign suggest throughout pressure. About kitchen method leg wrong and upon those.",
+        "bio": "Tree trial radio. Audience give culture key rest once national.\nYear according white in. Always type realize for piece wish matter. Consumer safe all yourself knowledge speech."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
