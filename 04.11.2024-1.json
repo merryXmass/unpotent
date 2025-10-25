@@ -1,0 +1,25 @@
+{
+    "name": "Justin Torres",
+    "age": 97,
+    "address": {
+        "street": "Peter Lakes",
+        "city": "Port Angiestad",
+        "state": "Missouri",
+        "zip": "23718"
+    },
+    "contact": {
+        "phone": "724-587-7164x862",
+        "servicePhone": "800005268"
+    },
+    "birthday": "1928-02-01",
+    "ip": "13.177.105.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting system produce difficult economic itself similar. Sure use in fact mouth tell. Special nor always maintain. Event offer case join second they recognize.",
+        "bio": "Marriage ever especially life my huge letter. Employee certain arm including once consumer. Let police oil responsibility show training send new.\nWeek century cut we you with little."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
