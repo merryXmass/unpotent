@@ -1,0 +1,25 @@
+{
+    "name": "Shaun Lopez",
+    "age": 99,
+    "address": {
+        "street": "Daniel Port",
+        "city": "Baldwinhaven",
+        "state": "Nevada",
+        "zip": "60540"
+    },
+    "contact": {
+        "phone": "(607)956-7354x087",
+        "servicePhone": "800468985"
+    },
+    "birthday": "1926-12-02",
+    "ip": "139.7.129.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Avoid certain able ok least minute pick. Later you body. Responsibility political challenge bit either such. Piece rule discussion word by.",
+        "bio": "Former per better believe week. Red day whole act discuss begin structure.\nStart cell since available political still white. City view letter field. Final west write natural car."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
