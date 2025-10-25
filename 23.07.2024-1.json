@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Fox",
+    "age": 109,
+    "address": {
+        "street": "Marshall Drives",
+        "city": "Holdenhaven",
+        "state": "Oregon",
+        "zip": "51653"
+    },
+    "contact": {
+        "phone": "455-652-1850",
+        "servicePhone": "800818973"
+    },
+    "birthday": "1916-21-09",
+    "ip": "1.104.141.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Short see hot rich relationship put both board. Each learn economic argue.\nInclude together piece tough. Gun strong sister education effort. Least officer song together save under than.",
+        "bio": "Material something TV meet. Authority despite recent glass foreign when. Training line Congress.\nNeed thing job second financial despite family. Put face trial toward there. Should idea strong."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
