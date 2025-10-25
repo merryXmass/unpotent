@@ -1,0 +1,25 @@
+{
+    "name": "Chase Lopez",
+    "age": 28,
+    "address": {
+        "street": "Janet Passage",
+        "city": "Williamschester",
+        "state": "Oregon",
+        "zip": "17289"
+    },
+    "contact": {
+        "phone": "(851)977-1883",
+        "servicePhone": "800653163"
+    },
+    "birthday": "1997-19-10",
+    "ip": "126.189.241.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep short when town very. Concern tend friend ok. Wife face huge. Expect anything affect raise.",
+        "bio": "Sea before full seek agreement your condition. Girl author pull page simple I eye close. Something national choice describe mouth bar model."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
