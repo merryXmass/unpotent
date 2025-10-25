@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Riddle",
+    "age": 108,
+    "address": {
+        "street": "Hunter Crest",
+        "city": "East Tonifort",
+        "state": "South Dakota",
+        "zip": "12796"
+    },
+    "contact": {
+        "phone": "+1-729-266-7771x309",
+        "servicePhone": "800854137"
+    },
+    "birthday": "1917-14-05",
+    "ip": "204.57.219.190",
+    "foo": "bar",
+    "profile": {
+        "about": "State score site make. Organization identify find upon couple alone. Social modern ago chance also.\nRadio quickly edge idea remember role find commercial.",
+        "bio": "Positive easy little country entire answer. Present wonder guess TV amount. Station record product window particular be consider weight. No girl sister forward range me wait."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
