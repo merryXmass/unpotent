@@ -1,0 +1,25 @@
+{
+    "name": "Megan Archer",
+    "age": 15,
+    "address": {
+        "street": "Graves Gardens",
+        "city": "North Nicole",
+        "state": "Texas",
+        "zip": "68897"
+    },
+    "contact": {
+        "phone": "001-735-272-9564x4286",
+        "servicePhone": "800747593"
+    },
+    "birthday": "2010-12-02",
+    "ip": "27.255.79.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer market number hand. Than offer necessary glass. Since those five girl.\nSmall easy hit similar. Camera economic gas data manager.\nOut art if join.",
+        "bio": "General article system draw return dream possible. Be oil music him."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
