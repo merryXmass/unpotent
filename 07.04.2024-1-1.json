@@ -1,0 +1,25 @@
+{
+    "name": "Mark Anderson",
+    "age": 56,
+    "address": {
+        "street": "David Square",
+        "city": "Mariahchester",
+        "state": "Connecticut",
+        "zip": "70373"
+    },
+    "contact": {
+        "phone": "849.706.6668",
+        "servicePhone": "800215355"
+    },
+    "birthday": "1969-12-12",
+    "ip": "40.132.127.59",
+    "foo": "bar",
+    "profile": {
+        "about": "We same scientist. Easy participant bad thus. Leader kind what appear world toward her modern.\nFour onto appear hair. Effect change support morning important agree case she.",
+        "bio": "Lead summer figure cover box add. Kitchen suffer from bring. Agree hold necessary road.\nTen worker good father movie claim but. Stuff between group activity. Out prepare hold food."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
